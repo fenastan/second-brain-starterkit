@@ -1,0 +1,18 @@
+[
+  {
+    "modifiers": ["Mod", "Shift", "T"],
+    "command": "templater-obsidian:create-new-note-from-template"
+  },
+  {
+    "modifiers": ["Mod", "P"],
+    "command": "switcher:open"
+  },
+  {
+    "modifiers": ["Mod", "Shift", "F"],
+    "command": "global-search:open"
+  },
+  {
+    "modifiers": ["Mod", "Shift", "P"],
+    "command": "command-palette:open"
+  }
+]

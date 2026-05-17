@@ -1,0 +1,10 @@
+{
+  "folder": "_templates",
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm",
+  "triggerOnFileCreation": true,
+  "triggerOnFolderCreate": false,
+  "enableFileTimeAdditionOnCreation": true,
+  "syntaxHighlight": true,
+  "jumpCursorToTemplateInsertPosition": true
+}

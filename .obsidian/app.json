@@ -1,0 +1,23 @@
+{
+  "attachmentFolderPath": "0. Source",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "1. Inbox",
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "spellcheck": true,
+  "vimMode": false,
+  "defaultViewMode": "source",
+  "promptDelete": false,
+  "useMarkdownLinks": false,
+  "legacyEditor": false,
+  "livePreview": false,
+  "showFrontmatter": true,
+  "focusNewTab": true,
+  "showIndentGuide": true,
+  "rightToLeft": false,
+  "tabSize": 4,
+  "useTab": true,
+  "strictLineBreaks": false,
+  "showUnsupportedFiles": false,
+  "propertiesInDocument": "hidden"
+}
